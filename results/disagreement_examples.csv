@@ -1,0 +1,23 @@
+id,intent,question,reference_answer,base_answer,ft_answer,rag_answer,base_score,ft_score,rag_score,base_similarity,ft_similarity,rag_similarity
+12,absher_register,What services does Absher give me?,"To create an Absher account, register on the Absher portal with your National ID or Iqama number and your mobile number registered with your telecom provider, then activate the account through a self-service kiosk, an activation office, or online verification. One account gives access to Interior Ministry services like passports, traffic, and civil affairs.","Absher provides various government services such as:
+
+1. E-Service Portal: A secure online platform that allows citizens to access government services, including applications, forms, and documents.
+
+2. Online Forms: Users can fill out online forms directly from their mobile devices or computers using the Absher app.
+
+3. Electronic Receipts: Provides electronic receipts for all government transactions, reducing paper waste.
+
+4. Mobile App: Offers an easy-to-use mobile application for accessing government services, making it convenient for users on-the-go.
+
+5. Government Services: Includes various government services like tax filing, utility bills, and social security numbers.
+
+6. Financial Services: Offers financial assistance programs and services related to personal finance management.
+
+7. Legal Services: Provides legal advice and assistance through the Absher website.
+
+8. Public Works: Offers information about public works projects and services provided by the government.
+
+9. Social Security Numbers: Allows users to obtain and manage their Social Security numbers securely.
+
+10. Tax Information:","Absher is the national digital platform that offers services such as driving license and vehicle registration, school and family affairs, social security, and traffic violations: register a vehicle, renew the driving license, or move to another location through an electronic transfer; book school and kindergarten classes, get family status, and follow up on school notifications; file a civil case electronically with the court, pay cases through SADAD, and follow their status; and access your account from any device.","Absher provides Passport Services, Traffic Services, Civil Affairs, and other Interior Ministry services such as passports, traffic, and civil affairs.",2.45,1.94,1.71,0.595,0.668,0.635
+84,traffic_violations,Where do I see the details and photo of my violation?,"View your traffic violations in Absher under Traffic services: each violation shows its details, location, and amount. Pay through SADAD using the violation or ID number. If you believe a violation is wrong, submit an objection from Absher within the allowed period and follow its status there.","To view the details and photo of your violation, you should visit the relevant government website or contact the appropriate department directly. They will provide you with the necessary information and documentation to complete the process.","Violations are recorded electronically in Absher under Violation Details, with its ID number linked to it. You can view that record from any Absher page, and amendments to it are logged in the same place as your violation.","View your traffic violations in Absher under Traffic services: each violation shows its details, location, and amount.",1.97,1.95,1.45,0.499,0.645,0.767

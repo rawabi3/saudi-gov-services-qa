@@ -1,0 +1,4 @@
+System,Average judge score (1-5),Cosine similarity to reference (0-1)
+Base (zero-shot),1.99,0.537
+Fine-tuned (LoRA),1.97,0.609
+RAG,1.82,0.652
